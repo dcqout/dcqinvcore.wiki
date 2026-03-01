@@ -16,7 +16,7 @@ All json files must be placed inside: <code>assets/dcqinv/map/<br>
 ├── <a href="https://github.com/dcqout/dcqinvcore/wiki/Textures">textures.json</a><br>
 ├── <a href="https://github.com/dcqout/dcqinvcore/wiki/Objects">objects.json</a><br>
 ├── <a href="https://github.com/dcqout/dcqinvcore/wiki/Containers">containers.json</a><br>
-├── <a href="https://github.com/dcqout/dcqinvcore/wiki/Inventory">inventory.json</a><br>
+├── <a href="https://github.com/dcqout/dcqinvcore/wiki/Inventories">inventory.json</a><br>
 │<br>
 ├── <a href="https://github.com/dcqout/dcqinvcore/wiki/Container">containers/</a><br>
 └── <a href="https://github.com/dcqout/dcqinvcore/wiki/Inventory">inventory/</a><br></code>
