@@ -12,9 +12,9 @@ Bellow you can find the folder structure, click the file you want to learn more 
 All json files must be placed inside: <code>assets/dcqinv/map/<br> 
 │<br>
 ├── <a href="https://github.com/dcqout/dcqinvcore/wiki/Textures">textures.json</a><br>
-├── objects.json<br>
-├── containers.json<br>
-├── inventory.json<br>
+├── <a href="https://github.com/dcqout/dcqinvcore/wiki/Objects">objects.json</a><br>
+├── <a href="https://github.com/dcqout/dcqinvcore/wiki/Containers">containers.json</a><br>
+├── <a href="https://github.com/dcqout/dcqinvcore/wiki/Inventory">inventory.json</a><br>
 │<br>
-├── containers/<br>
-└── inventory/<br></code>
+├── <a href="https://github.com/dcqout/dcqinvcore/wiki/Container">containers/</a><br>
+└── <a href="https://github.com/dcqout/dcqinvcore/wiki/Inventory">inventory/</a><br></code>
