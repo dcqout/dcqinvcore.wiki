@@ -2,7 +2,8 @@
 
 Container Core allows you deep containers customization using JSON files inside resource packs.
 
-⚠️Instead of hardcoding layouts, containers, and textures, everything is defined in structured JSON files located inside your resource pack.<br>
+⚠️Instead of hardcoding layouts, containers, and textures, everything is defined in structured JSON files located inside your resource pack.
+
 Bellow you can find the folder structure, click the file you want to learn more about, start with textures.json if you are not sure.
 
 ***
