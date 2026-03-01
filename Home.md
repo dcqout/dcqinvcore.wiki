@@ -9,12 +9,12 @@ Bellow you can find the folder structure, click the file you want to learn more 
 ***
 
 ## Folder Structure Navigation:
-All json files must be placed inside: `assets/dcqinv/map/`<br>
-`│`<br>
-`├── textures.json`<br>
-`├── objects.json`<br>
-`├── containers.json`<br>
-`├── inventory.json`<br>
-`│`<br>
-`├── containers/`<br>
-`└── inventory/`<br>
+All json files must be placed inside: <code>assets/dcqinv/map/<br> 
+│<br>
+├── <a href="https://github.com/dcqout/dcqinvcore/wiki/Textures">textures.json</a><br>
+├── objects.json<br>
+├── containers.json<br>
+├── inventory.json<br>
+│<br>
+├── containers/<br>
+└── inventory/<br></code>
