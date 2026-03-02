@@ -6,11 +6,44 @@ You can define your textures by naming it, giving the location named identifier,
 `"texture_name": {}` then `"texture_name": { "identifier": "location" }` and finally `"texture_name": { "identifier": "location", "size": {"X": 2, "Y": 3} }`
 
 ### Example 1
-`{` -- start<br>
- `"background1": {`<br>
-   `"identifier": "minecraft:dcqinv/background1", "size": {"X": 176, "Y": 166}`<br>
- `},`<br>
- `"background2": {`<br>
-   `"identifier": "minecraft:fletching/background2", "size": {"X": 124, "Y": 155}`<br>
- `}`<br>
-`}` -- end<br>
+```
+{ -- start
+ "background1": {
+   "identifier": "minecraft:dcqinv/background1", "size": {"X": 176, "Y": 166}
+ },
+ "background2": {
+   "identifier": "minecraft:fletching/background2", "size": {"X": 124, "Y": 155}
+ }
+} -- end
+```
+
+### Texture Pool
+
+The other way you can do this is by using the `"texture_pool"` key instead off the `"identifier"` inside your texture definition, by doing this you can give a name to each of your textures in the texture pool, they can be seen by the code and used by other jsons, keep in mind that if you name a texture here `"identifier"` the texture will be drawn, but the others textures will be still exposed for use.
+
+### Example 2
+```
+{ -- start
+ "background3": {
+   "texture_pool": {
+      "texture1": "minecraft:fletching/background4", "size": {"X": 77, "Y": 75},
+      "texture2": "minecraft:fletching/background5", "size": {"X": 99, "Y": 95}
+   }
+ },
+ "background6": {
+   "identifier": "minecraft:dcqinv/background6", "size": {"X": 100, "Y": 100}
+ }
+} -- end
+```
+
+The texture pool can be used inside a `container_name.json` like this:
+```
+{ -- start
+ "background3": [
+   {
+      "identifier": "texture1",
+      "positions": [ {"X": 55, "Y": 30} ]
+   }
+ ]
+} -- end
+```
