@@ -3,6 +3,8 @@
 Here is where you define your sprites texture location, you must place your sprites inside <code>assets\minecraft\textures\gui\sprites\dcqinv<br></code> or some other folder like <code>assets\minecraft\textures\gui\sprites\fletching</code>
 
 You can define your textures by naming it, giving the location named identifier, and the pixels size <br>
+
+like
 `"texture_name": {}` then `"texture_name": { "identifier": "location" }` and finally `"texture_name": { "identifier": "location", "size": {"X": 2, "Y": 3} }`
 
 ### Example 1
@@ -19,7 +21,7 @@ You can define your textures by naming it, giving the location named identifier,
 
 ### Texture Pool
 
-The other way you can do this is by using the `"texture_pool"` key instead off the `"identifier"` inside your texture definition, by doing this you can give a name to each of your textures in the texture pool, they can be seen by the code and used by other jsons, keep in mind that if you name a texture here `"identifier"` the texture will be drawn, but the others textures will be still exposed for use.
+The other way you can do this is by using the `"texture_pool"` key instead of the `"identifier"` inside your texture definition, by doing this you can give a name to each of your textures in the texture pool, they can be seen by the code and used by other jsons, keep in mind that if you name a texture here `"identifier"` the texture will be drawn, but the others textures will be still exposed for use.
 
 ### Example 2
 ```
