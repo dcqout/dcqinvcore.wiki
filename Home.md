@@ -7,6 +7,7 @@ Container Core allows you deep containers customization using JSON files inside 
 Below you can find the folder structure.<br>
 Click the file you want to learn more about.<br>
 If you're not sure where to start, begin with **textures.json.**<br>
+You can understand how jsons work here: https://www.w3schools.com/whatis/whatis_json.asp
 
 ***
 
