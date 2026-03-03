@@ -6,9 +6,10 @@ and contain `"sizer": "texture_name"` the full container will be the same size a
 ### Example
 ```
 { -- Start
-"container": {
-"sizer": "background_base",
-"inventory": { "type": "normal" }
+ "container": {
+   "sizer": "background_base",
+   "inventory": { "type": "normal" }
+ }
 } -- End
 ```
 
