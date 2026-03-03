@@ -1,6 +1,6 @@
 ### <inventory_name.json> Usually located at <code>assets/dcqinv/map/inventory/<br></code>
 
-Similar to <a href="https://github.com/dcqout/dcqinvcore/wiki/Containers">containers</a>, they can have objects and textures, an entire inventory may look like this
+Similar to <a href="https://github.com/dcqout/dcqinvcore/wiki/Containers">containers</a>, they can have objects and textures, an entire inventory may look like this, remember to have the right axis, you may want to set them to 1 left,top or 2 left,down (3 is right,top and 4 is right,down)
 
 ### Example
 ```
