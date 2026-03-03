@@ -9,14 +9,14 @@ like
 
 ### Example 1
 ```
-{ -- start
+{ -- Start
  "background1": {
    "identifier": "minecraft:dcqinv/background1", "size": {"X": 176, "Y": 166}
  },
  "background2": {
    "identifier": "minecraft:fletching/background2", "size": {"X": 124, "Y": 155}
  }
-} -- end
+} -- End
 ```
 
 ### Texture Pool
@@ -25,7 +25,7 @@ The other way you can do this is by using the `"texture_pool"` key instead of th
 
 ### Example 2
 ```
-{ -- start
+{ -- Start
  "background3": {
    "texture_pool": {
       "texture1": "minecraft:fletching/background4", "size": {"X": 77, "Y": 75},
@@ -35,17 +35,17 @@ The other way you can do this is by using the `"texture_pool"` key instead of th
  "background6": {
    "identifier": "minecraft:dcqinv/background6", "size": {"X": 100, "Y": 100}
  }
-} -- end
+} -- End
 ```
 
 The texture pool can be used inside a `container_name.json` like this:
 ```
-{ -- start
+{ -- Start
  "background3": [
    {
       "identifier": "texture1",
       "positions": [ {"X": 55, "Y": 30} ]
    }
  ]
-} -- end
+} -- End
 ```
