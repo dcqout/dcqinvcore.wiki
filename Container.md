@@ -37,3 +37,19 @@ Bellow you can see how `"background_base"` takes only `[ {} ]` see that the list
  } ]
 } -- End
 ```
+
+### Condition, Conditional, Callback
+
+Condition runs only one time before container creation, Conditional runs before every draw call, Callback runs after every draw call. they must have a name and may contain arguments, those arguments may only appear here, different from objects.
+
+```
+{ -- Start
+ "recipe_book": [ {
+   "conditional": {
+      "name": "recipe_book",
+      "arguments": { "sizer": "recipe_book_screen", "gap": 4, "book_gap": -1 }
+   },
+   "positions": [ {"X": 20, "Y": 34} ]
+ } ]
+} -- End
+```
