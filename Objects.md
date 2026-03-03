@@ -5,18 +5,18 @@ Creating an object here, requires a mod to set what it does, changing this witho
 ### Example
 
 ```
-{ -- start
+{ -- Start
  "entity_follow_mouse": {
    "type": "static",
    "arguments": ["axis","startX","startY","endX","endY","back","size","entity"]
  }
-} -- end
+} -- End
 ```
 
 ### Use exemple
 
 ```
-{ -- start
+{ -- Start
  "entity_follow_mouse": [ {
    "entity": "minecraft:warden",
    "startX": 25,
@@ -26,5 +26,5 @@ Creating an object here, requires a mod to set what it does, changing this witho
    "back": 0.0625,
    "size": 17
  } ]
-} -- end
+} -- End
 ```
