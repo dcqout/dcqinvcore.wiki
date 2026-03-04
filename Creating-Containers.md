@@ -1,4 +1,4 @@
-Requires modding.
+⚠️ Requires modding.
 
 To start creating your container create a key inside <a href=https://github.com/dcqout/dcqinvcore/wiki/Containers>containers.json</a> set it's `"identifier"` to the actual json file. From your mod, create a menu and a screen, the screen must implement the interface DcqScreen
 ```
