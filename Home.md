@@ -1,6 +1,6 @@
-# Welcome to the dcqinv Wiki 👋 (AI translated+)
+# Welcome to the dcqinv Wiki 👋
 
-**dcqinv** lets you redesign Minecraft's container and inventory screens — the crafting table,
+**dcqinv** (Wiki has been AI translated/enhanced by `Tama🤖`) lets you redesign Minecraft's container and inventory screens — the crafting table,
 chest, anvil, smithing table, creative inventory, and more — using plain **JSON files inside a
 resource pack**. No hardcoded layouts, no recompiling the mod to move a slot. If you can edit a
 text file, you can restyle a GUI.
